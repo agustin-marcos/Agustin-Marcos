@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--# Hola, soy Agustín 👋
+# Hola, soy Agustín 👋
 
 Estudiante de Ciencias de Datos de Argentina. Me interesa ganar experiencia en el sector de análisis de datos.
 
