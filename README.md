@@ -13,5 +13,5 @@ Estudiante de Ciencias de Datos de Argentina. Me interesa ganar experiencia en e
 - **Ofimática:** paquete Office, Excel
 - **IA aplicada:** uso de herramientas de inteligencia artificial para el apoyo tareas.
 
-## 📊 Proyectos destacados
+## 📊 Proyectos
 - [**Análisis exploratorio de ventas minoristas 2018**](https://github.com/agustin-marcos/analisis-ventas-retail-2018): qué categorías generan la ganancia, estacionalidad y efecto de los descuentos en el margen. Python, pandas y seaborn.
