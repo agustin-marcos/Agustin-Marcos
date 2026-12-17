@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**agustin-marcos/Agustin-Marcos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!--# Hola, soy Agustín 👋
 
-Here are some ideas to get you started:
+Estudiante de Ciencias de Datos de Argentina. Me interesa ganar experiencia en el sector de análisis de datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Formación
+- Analista Universitario en Ciencias de Datos (en curso): análisis de datos, machine learning y aprendizaje automático.
+- Inglés: nivel intermedio.
+
+## 🛠️ Herramientas
+- **Análisis y programación:** Python (pandas, matplotlib, seaborn, SciPy, scikit-learn), Git y GitHub
+- **Machine learning:** modelos de aprendizaje automático [supervisados y no supervisados ]
+- **Visualización y reportes:** Power BI
+- **Ofimática:** paquete Office, Excel
+- **IA aplicada:** uso de herramientas de inteligencia artificial para el apoyo tareas.
+
+## 📊 Proyectos destacados
+- [**Análisis exploratorio de ventas minoristas 2018**](https://github.com/agustin-marcos/analisis-ventas-retail-2018): qué categorías generan la ganancia, estacionalidad y efecto de los descuentos en el margen. Python, pandas y seaborn.
